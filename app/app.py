@@ -9,7 +9,7 @@ def home():
     return f"""
     <html>
       <body style="font-family: Arial, sans-serif; text-align: center; margin-top: 80px;">
-        <h1>🚀 Automated CI/CD Pipeline on AWS</h1>
+        <h1>🚀 Automated CI/CD Pipeline v2 - Live Update!</h1>
         <p>Deployed automatically via <b>GitHub Actions + Amazon ECR + EC2</b></p>
         <p style="font-size: 20px;">Current Version: <b style="color: #0073bb;">{version}</b></p>
       </body>
